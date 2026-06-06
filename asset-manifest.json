@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/airbnb-clone/static/css/main.ec2b7f8f.css",
+    "main.js": "/airbnb-clone/static/js/main.ad42a82f.js",
+    "index.html": "/airbnb-clone/index.html",
+    "main.ec2b7f8f.css.map": "/airbnb-clone/static/css/main.ec2b7f8f.css.map",
+    "main.ad42a82f.js.map": "/airbnb-clone/static/js/main.ad42a82f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ec2b7f8f.css",
+    "static/js/main.ad42a82f.js"
+  ]
+}
