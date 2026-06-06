@@ -5,7 +5,7 @@ import './index.css';
 export default function Nav() {
     return(
         <div className='nav'>
-            <img src='../images/favi.png' alt='airbnb logo'/>
+            <img src={`${process.env.PUBLIC_URL}/images/favi.png`} alt='airbnb logo'/>
         </div>
     )
 }

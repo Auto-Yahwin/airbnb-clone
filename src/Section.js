@@ -12,10 +12,10 @@ export default function Section(props) {
 
     return(
         <div className='sect'>
-            <img src={`../images/${props.image}`} className='cover' alt={props.alt} />
+            <img src={`${process.env.PUBLIC_URL}/images/${props.image}`} className='cover' alt={props.alt} />
             {tag && <div className='float-div'><p>{tag}</p></div>}
             <div className='div1'>
-                <img src='../images/star.png' className='star' alt="star" />
+                <img src={`${process.env.PUBLIC_URL}/images/star.png`} className='star' alt="star" />
                 <p>{props.rating}</p>
                 <p>({props.count})</p>
                 <span>.</span>
